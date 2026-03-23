@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-31T13:21:43 IST" name="Default suite" finished-at="2025-12-31T13:32:11 IST" duration-ms="628650">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-12-31T13:21:43 IST" name="Default test" finished-at="2025-12-31T13:32:11 IST" duration-ms="628650">
+      <class name="com.testRunner.TestRunnerTestNG">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:21:43 IST" name="setUpClass" finished-at="2025-12-31T13:21:44 IST" duration-ms="1570" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@54500139]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:21:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:23:00 IST" duration-ms="75698" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate that selecting a property from Ready to Move listing shows correct details."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:23:00 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:23:54 IST" duration-ms="54118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select an agent and validate that the agent details page opens in Top Agents."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:23:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:25:10 IST" duration-ms="75497" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate that selecting a locality filter from Budget Homes shows correct details."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:25:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:26:25 IST" duration-ms="75109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate See on Map and Full Screen functionality in Plots in Pune section."]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:26:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:27:16 IST" duration-ms="51344" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open Premium Homes and click on “Interior Designer in Pune” and validate that the page opens correctly.s"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:27:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:28:30 IST" duration-ms="74182" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email shows error and blocks phone reveal"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:28:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:29:44 IST" duration-ms="74049" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email shows error and blocks phone reveal"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:29:44 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:30:58 IST" duration-ms="73725" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email shows error and blocks phone reveal"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:30:58 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-31T13:32:11 IST" duration-ms="73022" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validate invalid email shows error and blocks phone reveal"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["All the properties in Buy Module of MagicBricks"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.testRunner.TestRunnerTestNG@dc7df28]" started-at="2025-12-31T13:32:11 IST" name="tearDownClass" finished-at="2025-12-31T13:32:11 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.testRunner.TestRunnerTestNG -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
