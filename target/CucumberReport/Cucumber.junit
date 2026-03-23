@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="626.981" tests="9" skipped="0" failures="0" errors="0" timestamp="2025-12-31T07:51:44.768377400Z">
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate that selecting a property from Ready to Move listing shows correct details." time="75.52">
+<system-out><![CDATA[
+Given User open the site and close the initial popup........................passed
+When User hover on Buy and click Ready to Move then switch to the new tab...passed
+And User capture listing title and price and open it........................passed
+Then the property details page is opened....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Select an agent and validate that the agent details page opens in Top Agents." time="54.114">
+<system-out><![CDATA[
+Given User am on MagicBricks home and close initial popup...................passed
+When User hover on Buy and open Flats in Pune...............................passed
+And User navigate to Top Agents and open first agent details................passed
+Then the agent details page is opened.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate that selecting a locality filter from Budget Homes shows correct details." time="75.488">
+<system-out><![CDATA[
+Given User am on home page..................................................passed
+When User hover on Buy and open Budget Homes................................passed
+And Open Top Localities filter and select locality..........................passed
+And Open the first property from results....................................passed
+Then the property address contains same locality............................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate See on Map and Full Screen functionality in Plots in Pune section." time="75.105">
+<system-out><![CDATA[
+Given User am on MagicBricks home page......................................passed
+When User hover on Buy and open Plots in Pune...............................passed
+And User click See on map and enter fullscreen on the map...................passed
+Then the fullscreen map is opened...........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Open Premium Homes and click on “Interior Designer in Pune” and validate that the page opens correctly.s" time="51.341">
+<system-out><![CDATA[
+Given User am on the home page of MagicBricks...............................passed
+When User hover on Buy and open Premium Homes...............................passed
+And User scroll to and open Interior Designers in Pune......................passed
+Then the Interior Designers page opens with property listings...............passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate invalid email shows error and blocks phone reveal - #1.1" time="74.171">
+<system-out><![CDATA[
+Given User is on the MagicBricks home page..................................passed
+When User hover on Buy and open Plot in Pune................................passed
+And User clicks on first property card and Get Phone No. button.............passed
+And Enter Name from sheet 0 and Email from row 1............................passed
+And User clicks on Get Contact Details button...............................passed
+Then User should see email error message....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate invalid email shows error and blocks phone reveal - #1.2" time="74.045">
+<system-out><![CDATA[
+Given User is on the MagicBricks home page..................................passed
+When User hover on Buy and open Plot in Pune................................passed
+And User clicks on first property card and Get Phone No. button.............passed
+And Enter Name from sheet 0 and Email from row 2............................passed
+And User clicks on Get Contact Details button...............................passed
+Then User should see email error message....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate invalid email shows error and blocks phone reveal - #1.3" time="73.722">
+<system-out><![CDATA[
+Given User is on the MagicBricks home page..................................passed
+When User hover on Buy and open Plot in Pune................................passed
+And User clicks on first property card and Get Phone No. button.............passed
+And Enter Name from sheet 0 and Email from row 3............................passed
+And User clicks on Get Contact Details button...............................passed
+Then User should see email error message....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="All the properties in Buy Module of MagicBricks" name="Validate invalid email shows error and blocks phone reveal" time="73.013">
+<system-out><![CDATA[
+Given User is on the MagicBricks home pages.................................passed
+When User hover on Buy and open Plot in Pune................................passed
+And User clicks on first property card and Get Phone No. button.............passed
+And Enter Name  and Email...................................................passed
+And User clicks on Get Contact Details button...............................passed
+Then User should see email error message....................................passed
+]]></system-out>
+</testcase>
+</testsuite>
